@@ -1,1 +1,1 @@
-Itsa de sidebar test
+Flask Quest is an RPG about two sentient flasks, Green and Orange, and their mission to stop Stercus and his company, Malus Incorporated, from destroying Earth to promote his colonization of P-451 E.
