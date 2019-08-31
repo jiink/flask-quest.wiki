@@ -1,1 +1,2 @@
-![](https://cdn.discordapp.com/attachments/367492846137245707/367829921147387904/orangedown1_-_Copy.png)
+![](https://cdn.discordapp.com/attachments/367492846137245707/367829921147387904/orangedown1_-_Copy.png)  
+Orange, another simple piece of laboratory glassware, is the second of the two brothers to wake up and is introduced as Green makes his way to the elevator room. He is Green’s brother who is energetic and follows his footsteps (literally). He is happier than the other characters and is basically a much more dramatic version of Green. He is empathetic and his favorite fruit is grape.
