@@ -1,0 +1,2 @@
+![](https://cdn.discordapp.com/attachments/325739291827503115/617169688677318659/greendown1_-_Copy.png)  
+This is Green, a simple flask full of green fluid; he is first character seen in-world and is a vessel for the player. Doesn’t speak often. A pretty cool dude. Green is the bravest of the 3 protagonists, Green, Orange, and Ribbit.
