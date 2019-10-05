@@ -1,0 +1,2 @@
+![](https://cdn.discordapp.com/attachments/367678312803205131/541436493902643201/unknown.png)
+Lanetta is the large, slightly futuristic sky-scraper filled city in Flask Quest. It is the second area in the game that the player enters and is where A1 Laboratories and Malus are located.
